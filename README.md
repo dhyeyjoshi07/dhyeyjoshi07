@@ -1,52 +1,38 @@
-<h1 align="center">Hi 👋, I'm Dhyey Joshi</h1><p align="center">
+<h1 align="center">Hi 👋, I'm Dhyey Joshi</h1>
+
+<p align="center">
   <strong><em>Mathematics & Computing undergraduate at SVNIT Surat, exploring the possibilities of AI and software.</em></strong>
-</p><p align="center">
+</p>
+
+<p align="center">
   <em>Interested in Generative AI, Responsible AI, machine learning, and data science.</em><br />
   <em>Currently strengthening my programming foundations and turning concepts into practical projects.</em>
-</p>🚀 About Me
-- 🎓 Pursuing a B.Tech in Mathematics & Computing at SVNIT Surat.
-- 🧠 Interested in Artificial Intelligence, Generative AI, and Responsible AI.
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Pursuing a B.Tech in **Mathematics & Computing at SVNIT Surat**.
+- 🧠 Interested in **Artificial Intelligence, Generative AI, and Responsible AI**.
 - 📊 Curious about the intersection of mathematics, computing, and data-driven problem solving.
-- 💻 Currently building my foundations in C++ and Python, while learning through hands-on projects.
+- 💻 Currently building my foundations in **C++ and Python**, while learning through hands-on projects.
 
 ---
 
 ## 🧠 Featured Projects
 
-### 💳 RupeeWave — Banking Backend
+### 📈 Stock Market Predictor — Learning Project
 
-<em>✏️ Say this in your own words.</em>
-
-#### Highlights
-
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL + Supabase migrations
-- <em>✏️ Say this in your own words.</em>
-
-🔗 **Live:** https://rupeewave.vercel.app
-
-📂 **Repository:** https://github.com/dhyeyjoshi07?tab=repositories
-
----
-
-### 🏍️ PillionPal — Ride-Sharing Backend
-
-<em>✏️ Say this in your own words.</em>
+A beginner machine-learning project exploring how historical stock-price data can be used to experiment with next-day closing-price predictions.
 
 #### Highlights
 
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- PostgreSQL-powered backend
-- Structured API architecture
-
-🔗 **Live:** https://pillionpal-api.onrender.com
-
-📂 **Repository:** https://github.com/dhyeyjoshi07?tab=repositories
+- Uses Python and historical market data from `yfinance`.
+- Experiments with a Scikit-learn Linear Regression model.
+- Uses a train/test split to explore model evaluation.
+- Visualizes historical data and predictions with Matplotlib.
+- Built as a hands-on introduction to data science and machine learning.
 
 ---
 
@@ -55,25 +41,19 @@
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,c" />
+  <img src="https://skillicons.dev/icons?i=cpp,python" alt="C++ and Python" />
 </p>
 
-### Backend
+### Databases & Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase" alt="MySQL" />
 </p>
 
-### Databases
+### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" />
-</p>
-
-### Tools & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github" alt="Git and GitHub" />
 </p>
 
 ---
@@ -81,8 +61,10 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dhyeyjoshi07"><img height="170" src="https://www.gitskins.com/api/section/stats?username=dhyeyjoshi07&theme=github-dark&mode=dark" /></a>
-  <img height="170" src="https://www.gitskins.com/api/section/stack?username=dhyeyjoshi07&theme=github-dark&mode=dark" />
+  <a href="https://github.com/dhyeyjoshi07">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhyeyjoshi07&show_icons=true&theme=github_dark&hide_border=true" alt="Dhyey's GitHub statistics" />
+  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhyeyjoshi07&layout=compact&theme=github_dark&hide_border=true" alt="Dhyey's most-used languages" />
 </p>
 
 ---
@@ -90,17 +72,12 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+  <a href="https://github.com/dhyeyjoshi07">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
   </a>
-  &nbsp;&nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
+  <!-- Add your LinkedIn profile URL and professional email when ready. -->
 </p>
 
 <p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
+  <em>Learning consistently, building thoughtfully, and staying curious.</em>
 </p>
-
-<p align="center"><sub>Dhyey Joshi · <a href="https://www.gitskins.com/readme-generator?template=community-sri-charan-machabhakthuni-eeip">Sri Charan Machabhakthuni</a> template by <a href="https://www.gitskins.com/creators/SreeCharan153">@SreeCharan153</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dhyeyjoshi07">GitSkins</a></sub></p>
