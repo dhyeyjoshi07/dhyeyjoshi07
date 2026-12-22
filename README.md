@@ -1,24 +1,13 @@
-<!---->
-
-<h1 align="center">Hi 👋, I'm Dhyey Joshi</h1>
-
-<p align="center">
-  <strong><em>✏️ A sentence about you and what you do.</em></strong>
-</p>
-
-<p align="center">
-  <em>✏️ A sentence about you and what you do.</em>
-  <em>✏️ A sentence about you and what you do.</em>
-</p>
-
----
-
-## 🚀 About Me
-
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
-- <em>✏️ A sentence about you and what you do.</em>
+<h1 align="center">Hi 👋, I'm Dhyey Joshi</h1><p align="center">
+  <strong><em>Mathematics & Computing undergraduate at SVNIT Surat, exploring the possibilities of AI and software.</em></strong>
+</p><p align="center">
+  <em>Interested in Generative AI, Responsible AI, machine learning, and data science.</em><br />
+  <em>Currently strengthening my programming foundations and turning concepts into practical projects.</em>
+</p>🚀 About Me
+- 🎓 Pursuing a B.Tech in Mathematics & Computing at SVNIT Surat.
+- 🧠 Interested in Artificial Intelligence, Generative AI, and Responsible AI.
+- 📊 Curious about the intersection of mathematics, computing, and data-driven problem solving.
+- 💻 Currently building my foundations in C++ and Python, while learning through hands-on projects.
 
 ---
 
